@@ -16,13 +16,13 @@ NanoVNA 是一款极其小巧的手持式矢量网络分析仪（VNA）。它自
 
 本代码仓库包含了 NanoVNA 的固件源代码。
 
-## Prepare ARM Cross Tools
+## 准备 ARM 交叉编译工具链
 
-**UPDATE**: Recent gcc version works to build NanoVNA, no need old version.
+**更新说明**: 较新的 GCC 版本即可用于编译 NanoVNA，无需再使用旧版本。
 
 ### MacOSX
 
-Install cross tools and firmware updating tool.
+安装交叉编译工具链和固件更新工具。
 
     $ brew tap px4/px4
     $ brew install gcc-arm-none-eabi-80
