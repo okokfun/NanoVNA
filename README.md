@@ -99,22 +99,23 @@ NanoVNA 是一款极其小巧的手持式矢量网络分析仪（VNA）。它自
 * [Schematics](/doc/nanovna-sch.pdf)
 * [PCB Photo](/doc/nanovna-pcb-photo.jpg)
 * [Block Diagram](/doc/nanovna-blockdiagram.png)
-* Kit available from https://ttrf.tk/kit/nanovna
+* 套件可从 https://ttrf.tk/kit/nanovna 获取。
 
-## Note
+## 注意事项
 
-Hardware design material is disclosed to prevent bad quality clone. Please let me know if you would have your own unit.
+公开硬件设计资料是为了防止市面上出现劣质山寨克隆品。如果您想购买属于自己的设备，请与我联系。
 
-## Authorized Distributor
+
+## 授权经销商
 
 * [Nooelec](https://www.nooelec.com/store/nanovna-bundle.html)
 * Switch Science(ja) [NanoVNA-H](https://www.switch-science.com/catalog/6405/) [NanoVNA-H4](https://www.switch-science.com/catalog/6406/)
 
-## Credit
+## 致谢
 
 * [@edy555](https://github.com/edy555)
 
-### Contributors
+### 贡献者列表
 
 * [@hugen79](https://github.com/hugen79)
 * [@cho45](https://github.com/cho45)
