@@ -1,4 +1,4 @@
-NanoVNA - Very tiny handheld Vector Network Analyzer
+NanoVNA - 超微型手持式矢量网络分析仪。
 ==========================================================
 
 [![GitHub release](http://img.shields.io/github/release/ttrftech/NanoVNA.svg?style=flat)][release]
