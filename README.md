@@ -10,14 +10,11 @@ NanoVNA - 超微型手持式矢量网络分析仪。
 <img src="/doc/nanovna.jpg" width="480px">
 </div>
 
-# About
+# 简介
 
-NanoVNA is very tiny handheld Vector Network Analyzer (VNA). It is
-standalone with lcd display, portable device with battery. This
-project aim to provide an RF gadget but useful instrument for
-enthusiast.
+NanoVNA 是一款极其小巧的手持式矢量网络分析仪（VNA）。它自带 LCD 显示屏，内置电池，是一款完全独立运行的便携设备。该项目旨在为爱好者们提供一款实用且有趣的射频小工具。
 
-This repository contains source of NanoVNA firmware.
+本代码仓库包含了 NanoVNA 的固件源代码。
 
 ## Prepare ARM Cross Tools
 
