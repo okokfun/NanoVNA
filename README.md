@@ -37,45 +37,46 @@ NanoVNA 是一款极其小巧的手持式矢量网络分析仪（VNA）。它自
     $ PATH=/usr/local/gcc-arm-none-eabi-8-2018-q4-major/bin:$PATH
     $ sudo apt install -y dfu-util
 
-## Fetch source code
+## 获取源代码
 
-Fetch source and submodule.
+获取源代码及子模块（submodule）。
 
     $ git clone https://github.com/ttrftech/NanoVNA.git
     $ cd NanoVNA
     $ git submodule update --init --recursive
 
-## Build
+## 构建
 
-Just make in the directory.
+直接在当前目录下执行 make 命令即可。
 
     $ make
 
-### Build firmware using docker
+### 使用 Docker 构建固件
 
-Using [this docker image](https://hub.docker.com/r/edy555/arm-embedded) and without installing arm toolchain, you can build the firmware.
+使用该 [Docker 镜像](https://hub.docker.com/r/edy555/arm-embedded)，您无需在本地安装 ARM 交叉编译工具链，即可直接构建固件。
 
     $ cd NanoVNA
     $ docker run -it --rm -v $(PWD):/work edy555/arm-embedded:8.2 make
 
-## Flash firmware
+## 烧录固件
 
-First, make device enter DFU mode by one of following methods.
+首先，请通过以下方法之一，使设备进入 DFU（Device Firmware Update，设备固件升级）模式：
 
-* Jumper BOOT0 pin at powering device
-* Select menu Config->DFU (needs recent firmware)
+- 在给设备上电时，使用跳线帽短接 BOOT0 引脚
 
-Then, flash firmware using dfu-util via USB.
+- 在设备菜单中选择 Config -> DFU（需要设备已刷入较新的固件版本）
+
+然后，通过 USB 接口使用 dfu-util 工具烧录固件。
 
     $ dfu-util -d 0483:df11 -a 0 -s 0x08000000:leave -D build/ch.bin
 
-Or simply use make.
+或者，直接执行  make  命令即可。
 
     $ make flash
 
-## Companion Tools
+## 配套工具
 
-There are seveal numbers of great companion PC tools from third-party.
+目前有许多优秀的第三方 PC 端配套工具。
 
 * [NanoVNASharp Windows software](https://drive.google.com/drive/folders/1IZEtx2YdqchaTO8Aa9QbhQ8g_Pr5iNhr) by hugen79
 * [NanoVNA WebSerial/WebUSB](https://github.com/cho45/NanoVNA-WebUSB-Client) by cho45
