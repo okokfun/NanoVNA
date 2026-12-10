@@ -78,18 +78,23 @@ NanoVNA 是一款极其小巧的手持式矢量网络分析仪（VNA）。它自
 
 目前有许多优秀的第三方 PC 端配套工具。
 
-* [NanoVNASharp Windows software](https://drive.google.com/drive/folders/1IZEtx2YdqchaTO8Aa9QbhQ8g_Pr5iNhr) by hugen79
-* [NanoVNA WebSerial/WebUSB](https://github.com/cho45/NanoVNA-WebUSB-Client) by cho45
-* [Android NanoVNA app](https://play.google.com/store/apps/details?id=net.lowreal.nanovnawebapp) by cho45
-* [NanoVNASaver](https://github.com/mihtjel/nanovna-saver) by mihtjel
-* [TAPR VNAR4](https://groups.io/g/nanovna-users/files/NanoVNA%20PC%20Software/TAPR%20VNA) supports NanoVNA by erikkaashoek
-* see [python](/python/README.md) directory to use NanoVNA with Python and Jupyter Notebook.
+[NanoVNASharp：Windows 端软件](https://drive.google.com/drive/folders/1IZEtx2YdqchaTO8Aa9QbhQ8g_Pr5iNhr)，作者 hugen79
 
-## Documentation
+[NanoVNA WebSerial/WebUSB](https://github.com/cho45/NanoVNA-WebUSB-Client)：网页端工具，作者 cho45
+
+[Android NanoVNA app](https://play.google.com/store/apps/details?id=net.lowreal.nanovnawebapp)：Android 端应用，作者 cho45
+
+[NanoVNASaver](https://github.com/mihtjel/nanovna-saver)：（PC端数据保存工具），作者 mihtjel
+
+[TAPR VNAR4](https://groups.io/g/nanovna-users/files/NanoVNA%20PC%20Software/TAPR%20VNA)：支持 NanoVNA 的硬件/软件，作者 erikkaashoek
+
+如需使用 [Python](/python/README.md) 和 Jupyter Notebook 来操作 NanoVNA，请查看  python  目录。
+
+## 文档
 
 * [NanoVNA User Guide(ja)](https://cho45.github.io/NanoVNA-manual/) by cho45. [(en:google translate)](https://translate.google.com/translate?sl=ja&tl=en&u=https%3A%2F%2Fcho45.github.io%2FNanoVNA-manual%2F)
 
-## Reference
+## 引用
 
 * [Schematics](/doc/nanovna-sch.pdf)
 * [PCB Photo](/doc/nanovna-pcb-photo.jpg)
